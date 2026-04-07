@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicio Impuestos Nacionales</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <!-- CSS personalizado -->
+    <style>
+        /* Estilos personalizados */
+
+        .feature {
+            margin-bottom: 50px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease-in-out;
+            background-color: grey;
+        }
+
+        .feature:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .feature i {
+            font-size: 4rem;
+            color: #007bff;
+        }
+
+        .feature h2 {
+            margin-top: 20px;
+        }
+
+        .parque-img {
+            max-width: 100%;
+            border-radius: 10px;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .parque-img:hover {
+            transform: scale(1.1);
+        }
+
+        .navbar {
+            background-color: rgb(0, 0, 0);
+            /* Barra de navegación transparente cuando está arriba */
+            transition: background-color 0.5s ease-in-out;
+            /* Transición suave */
+            font-size: 20px;
+            /* Tamaño de fuente más grande */
+            color: white !important;
+            /* Color de texto blanco */
+            text-align: center;
+            /* Texto centrado */
+        }
+
+        .navbar-nav .nav-link {
+            color: white !important;
+            /* Color de texto blanco */
+        }
+
+        .navbar-scrolled {
+            background-color: black;
+            /* Color oscuro cuando se desplaza hacia abajo */
+        }
+
+        .navbar-brand {
+            font-size: 24px;
+            /* Tamaño de fuente para el logo */
+            color: white !important;
+            /* Color de texto blanco */
+        }
+
+        .carousel-item.zoom-in img {
+            animation: zoom-in 6s infinite alternate;
+        }
+
+        @keyframes zoom-in {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.1);
+            }
+        }
+
+        hr {
+            border: 2px solid black;
+            /* Cambia "red" al color que desees */
+            background-color: black;
+            /* Cambia "red" al color que desees */
+        }
+
+        .col-lg-4 ul {
+            list-style-type: none;
+            /* Elimina los puntos de la lista */
+            padding-left: 0;
+            /* Elimina el espacio de padding a la izquierda */
+        }
+
+        .col-lg-4 ul li {
+            padding-left: 1.5em;
+            /* Añade espacio a la izquierda para alinear los íconos y el texto */
+            position: relative;
+            /* Necesario para posicionar el ícono */
+        }
+
+        .col-lg-4 ul li .elementor-icon-list-icon {
+            position: absolute;
+            /* Coloca el ícono en una posición específica */
+            left: 0;
+            /* Alinea el ícono a la izquierda */
+        }
+
+        .carousel-caption {
+            position: absolute;
+            top: 40%;
+            bottom: 20px;
+            left: 15%;
+            z-index: 10;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            color: #fff;
+            text-align: left;
+        }
+
+        /* estilo usado  */
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top">
+        <div class="container">
+            <p>
+                <font face="IMPACT" size=5 color="white">SERVICIO DE IMPUESTOS NACIONALES</font>
+            </p>
+            <p>
+                <font face="IMPACT" size=5 color="white">Entidad facilitadora del cumplimiento de las obligaciones
+                    tributarias</font>
+            </p>
+        </div>
+    </nav>
+
+
+
+    <!-- Contenido principal -->
+    <main role="main">
+        <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+            <ol class="carousel-indicators">
+                <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+            </ol>
+            <div class="carousel-caption d-none d-md-block">
+                <h4>
+                    <font face="IMPACT" size=7 color="red">SERVICIO DE IMPUESTOS NACIONALES</font>
+                </h4>
+                <p>
+                    <font face="IMPACT" size=6 color="black">Facilitamos el cumplimiento de tus obligaciones tributarias</font>
+                </p>
+                <p>
+                    <font face="IMPACT" size=6 color="black">Transparencia, compromiso y servicio al ciudadano</font>
+                </p>
+                <p>
+                    <font face="IMPACT" size=6 color="black">¡Cumple con tus impuestos de forma fácil y segura!</font>
+                </p>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active zoom-in">
+                    <img src="https://lavozdetarija.com/wp-content/uploads/2023/01/sin.jpg"
+                        height="750" class="d-block w-100" alt="Imagen 1">
+                </div>
+                <div class="carousel-item zoom-in">
+                    <img src="https://www.opinion.com.bo/asset/thumbnail,992,558,center,center/media/opinion/images/2021/11/20/2021112018005157604.jpg"
+                        height="750" class="d-block w-100" alt="Imagen 2">
+                </div>
+                <div class="carousel-item zoom-in">
+                    <img src="https://accesoinvestigativo.com/wp-content/uploads/2025/06/Impuestos-Nacionales.jpg"
+                        height="750" class="d-block w-100" alt="Imagen 3">
+                </div>
+            </div>
+            <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="sr-only">Anterior</span>
+            </a>
+            <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="sr-only">Siguiente</span>
+            </a>
+        </div>
+
+        <!-- Seguridad Section -->
+        <div
+            style="background-image: url('https://st3.depositphotos.com/1312973/35593/i/600/depositphotos_355932844-stock-photo-abstract-black-background-black-bricks.jpg'); height: auto; width: 100%; padding: 20px 0;">
+            <h1 style="text-align: center; color: white;">RÉGIMENES ESPECIALES</h1>
+            <!-- RÉGIMEN TRIBUTARIO SIMPLIFICADO -->
+            <div class="container-fluid mt-5">
+                <section class="section text-white py-5" style="background-color: #648adb;">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-7 mb-4 mb-md-0">
+                                <h2 style="color: black;" class="mb-4">RÉGIMEN TRIBUTARIO SIMPLIFICADO</h2>
+                                <p style="color: black;">El Régimen Tributario Simplificado es un sistema especial
+                                    dirigido a pequeños contribuyentes, como comerciantes minoristas y artesanos, que
+                                    les permite
+                                    cumplir con sus obligaciones fiscales mediante pagos fijos periódicos, sin necesidad
+                                    de
+                                    llevar contabilidad completa ni emitir facturas, facilitando así el cumplimiento de
+                                    sus
+                                    impuestos. Para formalizar este pago, el contribuyente debe utilizar el Formulario
+                                    4500,
+                                    el cual es el documento oficial habilitado por la administración tributaria para
+                                    este fin. </p>
+                                <a style="color: black;" href="#" class="btn btn-outline-light btn-lg"
+                                    data-toggle="modal" data-target="#modalRTS">Conocer Más</a>
+                                <a style="color: black;" href="#" class="btn btn-outline-light btn-lg"
+                                    data-toggle="modal" data-target="#modalRTSForm">Pasos del form 4500</a>
+                            </div>
+                            <div class="col-md-5">
+                                <img src="https://www.impuestos.gob.bo/wp-content/uploads/2025/10/rts.jpg"
+                                    class="img-fluid" alt="Parque Público">
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <!-- RÉGIMEN AGROPECUARIO UNIFICADO -->
+            <div class="container-fluid mt-5">
+                <section class="section text-white py-5" style="background-color: #64db64;">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-5 mb-4 mb-md-0">
+                                <img src="https://s1.boliviaimpuestos.com/img/2026/01/09181026/image-1.png"
+                                    class="img-fluid" alt="Seguridad">
+                            </div>
+                            <div class="col-md-7">
+                                <h2 style="color: black;" class="mb-4">RÉGIMEN AGROPECUARIO UNIFICADO</h2>
+                                <p style="color: black;">El Régimen Agropecuario Unificado (RAU) es un sistema
+                                    tributario especial dirigido a pequeños y medianos productores del sector
+                                    agropecuario, que simplifica el pago de impuestos mediante una cuota fija
+                                    basada en la extensión de tierra y la actividad productiva, facilitando así
+                                    el cumplimiento de sus obligaciones fiscales. Para formalizar la declaración
+                                    y el pago, el contribuyente debe utilizar obligatoriamente el Formulario 701.
+                                    Este formulario se genera a través de la Oficina Virtual del Servicio de Impuestos
+                                    Nacionales.</p>
+                                <a style="color: black;" href="#" class="btn btn-outline-light btn-lg"
+                                    data-toggle="modal" data-target="#modalRAU">Conocer Más</a>
+                                <a style="color: black;" href="#" class="btn btn-outline-light btn-lg"
+                                    data-toggle="modal" data-target="#modalRAUForm">Pasos del FORM 701</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <!-- SISTEMA TRIBUTARIO INTEGRADO -->
+            <div class="container-fluid mt-5">
+                <section class="section text-white py-5" style="background-color: #e25411;">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-7 mb-4 mb-md-0">
+                                <h2 style="color: black;" class="mb-4">SISTEMA TRIBUTARIO INTEGRADO</h2>
+                                <p style="color: black;" class="lead mb-4">El Sistema Tributario Integrado (STI)
+                                    es un régimen especial dirigido a personas naturales que prestan servicios de
+                                    transporte público, ya sea de pasajeros o de carga y para realizar la declaración
+                                    y el pago, el contribuyente debe utilizar el Formulario 702, ya que este formulario
+                                    se
+                                    presenta a través del sistema electrónico habilitado por el Servicio de Impuestos
+                                    Nacionales. </p>
+                                <a style="color: black;" href="#" class="btn btn-outline-light btn-lg"
+                                    data-toggle="modal" data-target="#modalSTI">Conocer Más</a>
+                                <a style="color: black;" href="#" class="btn btn-outline-light btn-lg"
+                                    data-toggle="modal" data-target="#modalSTIForm">Pasos del FORM 702</a>
+                            </div>
+                            <div class="col-md-5">
+                                <img src="https://www.impuestos.gob.bo/wp-content/uploads/2025/10/sti-1.jpg"
+                                    class="img-fluid" alt="Parque Público">
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- BOTON CONOCER MAS -->
+    <div class="modal fade" id="modalRTS" tabindex="-1" role="dialog" aria-labelledby="modalRTSLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
+            <div style="background-color: white;" class="modal-content">
+                <div class="modal-header">
+                    <h5 style="color: black;" class="modal-title" id="modalRTSLabel">
+                        Régimen Tributario Simplificado (RTS)
+                    </h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row">
+
+                        <!-- DESCRIPCIÓN GENERAL -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #648adb;">
+                                <div class="row">
+                                    <div class="col-lg-4 col-md-12">
+                                        <img src="https://vision360-s3.cdn.net.ar/s3i233/2024/03/vision360/images/51/59/515997_c5ef2f1632163809cc4edbd8a866ad59ed8a348a031c2fcd264bf0c374e9cc34/md.webp"
+                                            class="img-fluid" alt="Impuestos Bolivia">
+                                    </div>
+                                    <div class="col-lg-8 col-md-12">
+                                        <p>
+                                            El Régimen Tributario Simplificado (RTS) es un sistema dirigido a pequeños
+                                            comerciantes minoristas y vivanderos que realizan ventas en pequeña escala.
+                                            Su objetivo es facilitar el cumplimiento de las obligaciones tributarias
+                                            mediante
+                                            el pago de una cuota fija, evitando cálculos complejos de impuestos.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QUIÉNES PUEDEN ACCEDER -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #648adb;">
+                                <h2>¿Quiénes pueden acogerse?</h2>
+                                <p>
+                                    Personas naturales que realizan actividades de comercio minorista, como:
+                                    venta en mercados, kioscos, tiendas pequeñas o puestos ambulantes.
+                                    No deben emitir facturas ni realizar actividades industriales o de servicios.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- REQUISITOS -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #648adb;">
+                                <h2>Requisitos</h2>
+                                <ul>
+                                    <li>Ser persona natural</li>
+                                    <li>No superar los límites de capital establecidos</li>
+                                    <li>No emitir facturas</li>
+                                    <li>No realizar actividades de importación o producción industrial</li>
+                                </ul>
+                                <div class="col-lg-7 col-md-12">
+                                    <img src="https://s1.boliviaimpuestos.com/img/2023/08/31151915/NIT-del-Regimen-Simplificado-RTS-1.png"
+                                        class="img-fluid" alt="">
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- CATEGORÍAS -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #648adb;">
+                                <h2>Categorías del RTS</h2>
+                                <p>
+                                    Los contribuyentes se clasifican en categorías según su capital y nivel de
+                                    actividad.
+                                    Cada categoría determina el monto fijo a pagar de manera bimestral.
+                                </p>
+                                <div class="col-lg-7 col-md-12">
+                                    <img src="https://s1.boliviaimpuestos.com/img/2018/11/12101333/REGIMEN-SIMPLIFICADO-CATEGORIAS.png"
+                                        class="img-fluid" alt="Parque Laguna de Cota Cota">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PAGOS -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #648adb;">
+                                <h2>Forma de Pago</h2>
+                                <div class="row">
+                                    <div class="col-lg-6 col-md-12">
+                                        <b>Periodicidad</b>
+                                        <p>
+                                            El pago se realiza cada dos meses (bimestral).
+                                        </p>
+                                    </div>
+                                    <div class="col-lg-6 col-md-12">
+                                        <b>Características</b>
+                                        <p>
+                                            Se paga una cuota fija dependiendo de la categoría, sin necesidad de
+                                            declarar IVA o IT.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- VENTAJAS -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #648adb;">
+                                <h2>Ventajas</h2>
+                                <ul>
+                                    <li>Sistema simple y fácil de cumplir</li>
+                                    <li>No requiere contabilidad compleja</li>
+                                    <li>No se presentan declaraciones juradas</li>
+                                    <li>Pagos accesibles según categoría</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- LIMITACIONES -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #648adb;">
+                                <h2>Limitaciones</h2>
+                                <ul>
+                                    <li>No permite emitir facturas</li>
+                                    <li>No aplica a empresas ni sociedades</li>
+                                    <li>Restricción en el nivel de ingresos y capital</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- OBLIGACIONES -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #648adb;">
+                                <h2>Obligaciones</h2>
+                                <ul>
+                                    <li>Pagar puntualmente la cuota bimestral</li>
+                                    <li>Exhibir el certificado de inscripción</li>
+                                    <li>Respetar los límites del régimen</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" style="background-color: #648adb;" class="btn btn-secondary"
+                        data-dismiss="modal">
+                        Cerrar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalRAU" tabindex="-1" role="dialog" aria-labelledby="modalRAULabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
+            <div style="background-color: white;" class="modal-content">
+                <div class="modal-header">
+                    <h5 style="color: black;" class="modal-title" id="modalRAULabel">
+                        Régimen Agropecuario Unificado (RAU)
+                    </h5>
+                    <button type="button" class="close" data-dismiss="modal">
+                        <span>&times;</span>
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row">
+
+                        <!-- DESCRIPCIÓN -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #64db64;">
+                                <div class="row">
+                                    <div class="col-lg-7">
+                                        <img src="https://cdn.slidesharecdn.com/ss_thumbnails/3rau-240827175837-faa0a519-thumbnail.jpg?width=640&height=640&fit=bounds"
+                                            class="img-fluid" alt="Actividad agropecuaria">
+                                    </div>
+                                    <div class="col-lg-5">
+                                        <p>
+                                            El Régimen Agropecuario Unificado (RAU) está dirigido a personas naturales
+                                            que realizan actividades agrícolas o pecuarias. Simplifica el pago de
+                                            impuestos
+                                            mediante una cuota anual basada en la extensión de tierra utilizada.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QUIÉNES ACCEDEN -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #64db64;">
+                                <h2>¿Quiénes pueden acogerse?</h2>
+                                <p>
+                                    Productores agropecuarios pequeños y medianos que trabajan en actividades agrícolas,
+                                    ganaderas, avícolas o similares dentro del territorio boliviano.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- REQUISITOS -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #64db64;">
+                                <h2>Requisitos</h2>
+                                <ul>
+                                    <li>Ser propietario o poseedor de tierras productivas</li>
+                                    <li>Realizar actividades agropecuarias</li>
+                                    <li>No dedicarse a actividades comerciales o industriales</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- FORMA DE PAGO -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #64db64;">
+                                <h2>Forma de Pago</h2>
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <b>Periodicidad</b>
+                                        <p>Anual</p>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <b>Base de cálculo</b>
+                                        <p>Extensión de tierra y tipo de actividad productiva</p>
+
+                                    </div>
+                                    <div class="col-lg-7 col-md-12">
+                                        <img src="https://www.rentaoventa.com/blog-inmobiliario/wp-content/uploads/2024/12/Diseno-sin-titulo-1.png"
+                                            class="img-fluid" alt="Parque Laguna de Cota Cota">
+                                    </div>
+
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- VENTAJAS -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #64db64;">
+                                <h2>Ventajas</h2>
+                                <ul>
+                                    <li>Simplificación tributaria</li>
+                                    <li>No requiere contabilidad compleja</li>
+                                    <li>Pago único anual</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- OBLIGACIONES -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #64db64;">
+                                <h2>Obligaciones</h2>
+                                <ul>
+                                    <li>Pagar el impuesto anual</li>
+                                    <li>Registrar correctamente la actividad</li>
+                                    <li>Cumplir límites del régimen</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" style="background-color: #64db64;"
+                        data-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalSTI" tabindex="-1" role="dialog" aria-labelledby="modalSTILabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
+            <div style="background-color: white;" class="modal-content">
+                <div class="modal-header">
+                    <h5 style="color: black;" class="modal-title" id="modalSTILabel">
+                        Sistema Tributario Integrado (STI)
+                    </h5>
+                    <button type="button" class="close" data-dismiss="modal">
+                        <span>&times;</span>
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row">
+
+                        <!-- DESCRIPCIÓN -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #e25411;">
+                                <div class="row">
+                                    <div class="col-lg-7">
+                                        <img src="https://cdn.slidesharecdn.com/ss_thumbnails/sti19-230516184505-9f97990e-thumbnail.jpg?width=640&height=640&fit=bounds"
+                                            class="img-fluid" alt="Transporte Bolivia">
+                                    </div>
+                                    <div class="col-lg-5">
+                                        <p>
+                                            El Sistema Tributario Integrado (STI) es un régimen especial para personas
+                                            naturales que prestan servicios de transporte público de pasajeros o carga.
+                                            Permite pagar una cuota fija mensual sustituyendo impuestos como el IVA y el
+                                            IT.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QUIÉNES ACCEDEN -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #e25411;">
+                                <h2>¿Quiénes pueden acogerse?</h2>
+                                <p>
+                                    Conductores propietarios de vehículos que realizan transporte urbano,
+                                    interprovincial o de carga.
+                                </p>
+                                <div class="col-lg-7 col-md-12">
+                                    <img src="https://cd1.eju.tv/wp-content/uploads/2017/01/588f60afedb3a.jpg"
+                                        class="img-fluid" alt="Parque Laguna de Cota Cota">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- REQUISITOS -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #e25411;">
+                                <h2>Requisitos</h2>
+                                <ul>
+                                    <li>Ser persona natural</li>
+                                    <li>Tener vehículo registrado para transporte</li>
+                                    <li>No pertenecer a otro régimen tributario</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- FORMA DE PAGO -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #e25411;">
+                                <h2>Forma de Pago</h2>
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <b>Periodicidad</b>
+                                        <p>Mensual</p>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <b>Características</b>
+                                        <p>Pago fijo según tipo de vehículo y servicio</p>
+                                    </div>
+                                    <div class="col-lg-7 col-md-12">
+                                        <img src="https://s1.boliviaimpuestos.com/img/2019/08/12100926/Sistema-Tributario-Integrado-4.png"
+                                            class="img-fluid" alt="Parque Laguna de Cota Cota">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- VENTAJAS -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #e25411;">
+                                <h2>Ventajas</h2>
+                                <ul>
+                                    <li>Simplificación del pago de impuestos</li>
+                                    <li>No requiere declaraciones complejas</li>
+                                    <li>Cuotas accesibles</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- OBLIGACIONES -->
+                        <div class="col-lg-12">
+                            <div class="feature" style="background-color: #e25411;">
+                                <h2>Obligaciones</h2>
+                                <ul>
+                                    <li>Pagar mensualmente</li>
+                                    <li>Mantener documentación del vehículo</li>
+                                    <li>Cumplir normativa de transporte</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" style="background-color: #e25411;"
+                        data-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- BOTON LLENADO DE FORMULARIO -->
+    <div class="modal fade" id="modalRTSForm" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div style="background-color:white;" class="modal-content">
+
+                <div class="modal-header">
+                    <h5 style="color:black;">Cómo llenar el Formulario 4500 - RTS</h5>
+                    <button class="close" data-dismiss="modal"><span>&times;</span></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row">
+
+                        <div class="col-lg-7">
+                            <img src="https://i.ytimg.com/vi/Gh4XLYdp-Fg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLB0YlnN3VVumD_SDB9f2kz5i-tEvQ"
+                                class="img-fluid" alt="Ejemplo formulario RTS">
+                        </div>
+
+                        <div class="col-lg-5">
+                            <p>
+                                Este formulario es para pequeños comerciantes. No necesitas hacer cálculos complicados,
+                                solo seguir estos pasos:
+                            </p>
+                        </div>
+
+                        <div class="col-lg-12 mt-3">
+                            <b>Pasos para llenar correctamente:</b>
+                            <p>
+                                <b>1. Datos personales:</b><br>
+                                Escribe tu nombre completo y tu número de NIT o Cédula de Identidad.<br><br>
+
+                                <b>2. Categoría:</b><br>
+                                Debes elegir tu categoría según tu capital o tamaño de negocio (esto lo define
+                                Impuestos).<br><br>
+
+                                <b>3. Periodo:</b><br>
+                                Indica el bimestre que estás pagando (ejemplo: Enero-Febrero).<br><br>
+
+                                <b>4. Monto:</b><br>
+                                El monto ya es fijo según tu categoría, no tienes que calcular nada.<br><br>
+
+                                <b>5. Firma:</b><br>
+                                Firma el formulario antes de presentarlo.
+                            </p>
+
+                            <b>Consejos:</b>
+                            <ul>
+                                <li>No dejes espacios en blanco</li>
+                                <li>Revisa bien tu categoría</li>
+                                <li>Paga dentro del plazo para evitar multas</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalRAUForm" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div style="background-color:white;" class="modal-content">
+
+                <div class="modal-header">
+                    <h5 style="color:black;">Cómo llenar el Formulario - RAU</h5>
+                    <button class="close" data-dismiss="modal"><span>&times;</span></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row">
+
+                        <div class="col-lg-7">
+                            <img src="https://online.fliphtml5.com/kerbd/hpmu/files/large/13.webp?1629985145"
+                                class="img-fluid" alt="Formulario RAU ejemplo">
+                        </div>
+
+                        <div class="col-lg-5">
+                            <p>
+                                Este formulario es para productores agropecuarios. Se basa en la cantidad de tierra
+                                y el tipo de actividad que realizas.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-12 mt-3">
+                            <b>Pasos para llenar correctamente:</b>
+                            <p>
+                                <b>1. Datos del contribuyente:</b><br>
+                                Nombre completo, NIT o CI.<br><br>
+
+                                <b>2. Ubicación del terreno:</b><br>
+                                Indica dónde se encuentra tu terreno (departamento, provincia, comunidad).<br><br>
+
+                                <b>3. Extensión:</b><br>
+                                Escribe cuántas hectáreas trabajas.<br><br>
+
+                                <b>4. Tipo de actividad:</b><br>
+                                Marca si es agrícola, ganadera o mixta.<br><br>
+
+                                <b>5. Cálculo del impuesto:</b><br>
+                                El monto se determina según tablas oficiales (no lo inventes).<br><br>
+
+                                <b>6. Pago anual:</b><br>
+                                Este impuesto se paga una vez al año.
+                            </p>
+
+                            <b>Consejos:</b>
+                            <ul>
+                                <li>No exagerar la extensión del terreno</li>
+                                <li>Usar datos reales</li>
+                                <li>Consultar tablas oficiales si dudas</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalSTIForm" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div style="background-color:white;" class="modal-content">
+
+                <div class="modal-header">
+                    <h5 style="color:black;">Cómo llenar el Formulario - STI</h5>
+                    <button class="close" data-dismiss="modal"><span>&times;</span></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row">
+
+                        <div class="col-lg-7">
+                            <img src="https://imgv2-1-f.scribdassets.com/img/document/387448311/original/bc3934cd48/1?v=1"
+                                class="img-fluid" alt="Formulario STI ejemplo">
+                        </div>
+
+                        <div class="col-lg-5">
+                            <p>
+                                Este formulario es para transportistas. El pago es mensual y depende del tipo de
+                                vehículo.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-12 mt-3">
+                            <b>Pasos para llenar correctamente:</b>
+                            <p>
+                                <b>1. Datos personales:</b><br>
+                                Nombre completo y NIT.<br><br>
+
+                                <b>2. Datos del vehículo:</b><br>
+                                Placa, tipo de vehículo (minibús, taxi, camión, etc.).<br><br>
+
+                                <b>3. Tipo de servicio:</b><br>
+                                Indicar si es transporte de pasajeros o carga.<br><br>
+
+                                <b>4. Periodo:</b><br>
+                                Señalar el mes que estás pagando.<br><br>
+
+                                <b>5. Monto:</b><br>
+                                Es un monto fijo según el tipo de vehículo.<br><br>
+
+                                <b>6. Pago:</b><br>
+                                Se realiza mensualmente en bancos autorizados.
+                            </p>
+
+                            <b>Consejos:</b>
+                            <ul>
+                                <li>Revisar bien la placa</li>
+                                <li>No equivocarse en el mes</li>
+                                <li>Pagar antes de la fecha límite</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer style="background-color: black;" class="text-white py-3">
+        <div class="container">
+
+            <!-- SEPARADOR -->
+            <hr style="background-color: white;">
+
+            <!-- DATOS DEL DESARROLLADOR -->
+            <div class="row text-center">
+
+                <div class="col-lg-12">
+                    <h4>Desarrollador del Sistema</h4>
+                </div>
+
+                <div class="col-lg-6">
+                    <p><b>Desarrollador:</b> Mujica Choquehuanca Adam Bernardo</p>
+                    <p><b>Rol:</b> Desarrollador Web</p>
+                    <p><b>Especialidad:</b> Frontend / Backend</p>
+                </div>
+
+                <div class="col-lg-6">
+                    <p><i class="fas fa-envelope"></i> mujicaadam72@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +591 77537272</p>
+                    <p><i class="fas fa-map-marker-alt"></i> La Paz - Bolivia</p>
+                </div>
+
+                <div class="col-lg-12">
+                    <p style="font-size: 14px; opacity: 0.8;">
+                        <hr>
+                        © 2026 Servicio de Impuestos Nacionales | Todos los derechos reservados
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS y scripts adicionales -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+        window.onscroll = function () { scrollFunction() };
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) {
+                document.querySelector(".navbar").classList.add("navbar-scrolled");
+            } else {
+                document.querySelector(".navbar").classList.remove("navbar-scrolled");
+            }
+        }
+    </script>
+</body>
+
+</html>
